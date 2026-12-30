@@ -1,0 +1,22 @@
+name = "aarogyacare-pharmacy"
+main = ".open-next/worker.js"
+compatibility_date = "2025-03-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".open-next/assets"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pharmacy-inventory-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "db/migrations"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "pharmacy-assets"
+
+[vars]
+DEFAULT_PHARMACY_SLUG = "default-pharmacy"
+APP_URL = "https://your-pharmacy.example.com"

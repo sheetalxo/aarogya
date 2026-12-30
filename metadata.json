@@ -1,0 +1,6 @@
+{
+  "name": "AarogyaCare Pharmacy Platform",
+  "description": "Modern multi-tenant medical store website and admin inventory panel for Indian pharmacies, built for Next.js and Cloudflare D1/R2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
